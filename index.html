@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1B4DFF" />
+    <title>Relevo: que ningún cambio de turno se pierda</title>
+    <meta name="description" content="Relevo reúne avisos con confirmación de lectura, tareas con responsable e incidencias por sucursal para minimarkets y tiendas de conveniencia." />
+    <meta property="og:title" content="Relevo: que ningún cambio de turno se pierda" />
+    <meta property="og:description" content="Avisos, tareas e incidencias de tu minimarket en una sola pantalla." />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Formulario estático para que Netlify lo detecte en cada build.
+         Debe tener los mismos campos que src/components/ContactForm.jsx -->
+    <form name="contacto" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="text" name="nombre" />
+      <input type="text" name="negocio" />
+      <input type="email" name="correo" />
+      <textarea name="mensaje"></textarea>
+      <input type="text" name="bot-field" />
+    </form>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
