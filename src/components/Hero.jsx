@@ -25,11 +25,8 @@ export default function Hero() {
             Relevo reúne los avisos, las tareas y las incidencias de tu minimarket en una sola pantalla. El turno que
             entra sabe qué pasó, qué falta y quién lo hace.
           </p>
-          <div className="mt-9 flex flex-wrap gap-4">
-            <a href="#contacto" className="rounded-2xl bg-yellow px-7 py-4 text-lg font-bold text-ink">
-              Quiero ver una demo
-            </a>
-            <a href="#beneficios" className="rounded-2xl border-2 border-white px-7 py-4 text-lg font-bold">
+          <div className="mt-9">
+            <a href="#beneficios" className="inline-block rounded-2xl bg-yellow px-7 py-4 text-lg font-bold text-ink">
               Ver beneficios
             </a>
           </div>

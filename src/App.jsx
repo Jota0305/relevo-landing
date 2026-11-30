@@ -1,6 +1,5 @@
 import Hero from './components/Hero'
 import ContactForm from './components/ContactForm'
-import CTABanner from './components/CTABanner'
 import Servicio from './components/Servicio'
 import Beneficios from './components/Beneficios'
 import Testimonios from './components/Testimonios'
@@ -12,12 +11,11 @@ export default function App() {
     <>
       <main>
         <Hero />
-        <ContactForm />
-        <CTABanner />
         <Servicio />
         <Beneficios />
         <Testimonios />
         <Cierre />
+        <ContactForm />
       </main>
       <Footer />
     </>

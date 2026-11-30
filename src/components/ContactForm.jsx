@@ -33,9 +33,7 @@ export default function ContactForm() {
           <h2 className="font-display text-4xl font-extrabold leading-tight tracking-tight md:text-5xl">
             Cuéntanos de tu minimarket y te mostramos Relevo en acción.
           </h2>
-          <p className="mt-5 max-w-md text-lg leading-relaxed">
-            Déjanos tus datos. Te escribimos para coordinar una demo y resolver tus dudas.
-          </p>
+
         </div>
 
         <form onSubmit={onSubmit} className="rounded-3xl bg-white p-6 shadow-xl sm:p-8" aria-describedby="form-estado">
@@ -66,7 +64,7 @@ export default function ContactForm() {
             disabled={status === 'sending'}
             className="mt-6 min-h-14 w-full rounded-2xl bg-blue text-lg font-bold text-white disabled:opacity-60"
           >
-            {status === 'sending' ? 'Enviando...' : 'Quiero mi demo'}
+            {status === 'sending' ? 'Enviando...' : 'Enviar Solicitud'}
           </button>
 
           <p id="form-estado" role="status" aria-live="polite" className="mt-4 min-h-6 font-bold">
