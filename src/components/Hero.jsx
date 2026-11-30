@@ -11,9 +11,6 @@ export default function Hero() {
 
       <header className="mx-auto flex max-w-6xl items-center justify-between px-5 py-5">
         <Logo />
-        <a href="#contacto" className="rounded-full bg-yellow px-5 py-2.5 font-bold text-ink">
-          Pedir demo
-        </a>
       </header>
 
       <div className="mx-auto grid max-w-6xl items-center gap-16 px-5 pb-20 pt-8 lg:grid-cols-[1.15fr_0.85fr] lg:pb-28 lg:pt-14">
